@@ -1,0 +1,17 @@
+[rag]
+chunk_size = 1000
+chunk_overlap = 200
+top_k = 6
+candidate_k = 18
+search_type = "similarity"
+
+[data]
+minimum_games = 100
+wiki_request_interval = 0.35
+max_wiki_documents_per_game = 8
+collection_cache_ttl_hours = 24
+current_info_cache_ttl_minutes = 60
+
+[models]
+chat_model = "gpt-5.4-nano"
+embedding_model = "text-embedding-3-small"

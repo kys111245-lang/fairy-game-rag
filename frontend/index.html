@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="공개 자료를 근거로 모바일 게임 정보를 검색하는 Fairy">
+  <title>Fairy · 모바일 게임 아카이브</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="Fairy 홈"><span class="brand-mark">✦</span> Fairy</a><span class="topbar-note">모바일 게임 지식 아카이브</span></header>
+  <main class="layout">
+    <section class="intro"><p class="eyebrow">GAME KNOWLEDGE ARCHIVE</p><h1>게임 탐험을<br><span>더 똑똑하게</span></h1><p class="lead">게임을 찾고, 공개 자료를 근거로 답을 확인하세요.</p></section>
+    <section class="panel" aria-labelledby="chat-title">
+      <div class="panel-head"><div><p class="eyebrow">ASK FAIRY</p><h2 id="chat-title">게임에 질문하기</h2></div><span id="health" class="status">연결 확인 중</span></div>
+      <label for="game">질문할 게임</label><select id="game" disabled><option>게임 목록을 불러오는 중…</option></select>
+      <div id="game-detail" class="game-detail"></div>
+      <label for="question">궁금한 내용을 입력하세요</label><textarea id="question" rows="4" maxlength="3000" placeholder="예: 초보자가 처음 시작할 때 알아둘 점은?" ></textarea>
+      <label for="mode">답변 방식</label><select id="mode"><option>일반 질의응답</option><option>초보자 시작 가이드</option><option>게임 운영·업데이트 요약</option></select>
+      <details class="sources"><summary>검색 사이트 설정</summary><p>질문과 함께 살펴볼 공개 자료를 고르세요.</p><div id="source-options" class="source-options"></div><label for="domain">직접 추가할 사이트 (선택)</label><input id="domain" type="text" placeholder="예: arknights.wiki 또는 example.com" maxlength="200"></details>
+      <button id="ask" class="primary">답변 찾기 <span aria-hidden="true">→</span></button>
+      <p id="notice" class="notice">가격·할인·이벤트는 수집 시점에 따라 달라질 수 있어요. 결제 전 원문을 확인하세요.</p>
+      <div id="error" class="error" role="alert" hidden></div>
+    </section>
+    <section id="answer-panel" class="panel answer-panel" hidden><p class="eyebrow">FAIRY ANSWER</p><div id="answer"></div><div id="citations" class="citations"></div></section>
+    <section class="panel search-panel"><div><p class="eyebrow">DISCOVER</p><h2>조건으로 게임 찾기</h2></div><label for="condition">원하는 조건</label><div class="search-row"><input id="condition" type="text" maxlength="500" placeholder="예: 무료 롤플레잉 게임"><button id="find">찾기</button></div><div id="results" class="results"></div></section>
+    <footer>Fairy는 공개 자료를 정리하는 교육용 프로젝트입니다. 자료의 정확성과 최신성은 원문에서 확인하세요.</footer>
+  </main>
+</body>
+</html>

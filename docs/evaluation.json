@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-21T15:53:34+09:00",
+  "game": "붕괴: 스타레일",
+  "method": "실제 GMS 모델, 동일 질문 쌍, RAG 전은 문서 미제공, RAG 후는 기존 Chroma 검색",
+  "metric_note": "keyword_proxy는 예상 스토어 값의 단순 문자열 포함 여부다. 최종 정확도는 저장된 스토어 항목과 인용 원문을 함께 사람이 확인해야 한다.",
+  "cases": [
+    {
+      "question": "붕괴: 스타레일: 이 게임을 개발한 회사는 어디인가요?",
+      "without_rag_keyword_proxy": false,
+      "with_rag_keyword_proxy": true,
+      "citation_present": true
+    },
+    {
+      "question": "붕괴: 스타레일: Google Play 스토어에서 표시한 장르는 무엇인가요?",
+      "without_rag_keyword_proxy": true,
+      "with_rag_keyword_proxy": true,
+      "citation_present": true
+    },
+    {
+      "question": "붕괴: 스타레일: 이 스토어 항목의 이용 등급은 어떻게 표시되어 있나요?",
+      "without_rag_keyword_proxy": false,
+      "with_rag_keyword_proxy": true,
+      "citation_present": true
+    },
+    {
+      "question": "붕괴: 스타레일: 수집된 Google Play 정보에서 가격은 무료인가요? 인앱 구매가 있나요?",
+      "without_rag_keyword_proxy": true,
+      "with_rag_keyword_proxy": true,
+      "citation_present": true
+    },
+    {
+      "question": "붕괴: 스타레일: 스토어 설명에 나온 전투 방식과 전투 전략 요소를 알려주세요.",
+      "without_rag_keyword_proxy": true,
+      "with_rag_keyword_proxy": true,
+      "citation_present": true
+    }
+  ],
+  "catalog": {
+    "games": 120,
+    "store_documents": 120,
+    "unique_game_ids": 120,
+    "games_without_store_document": 0,
+    "stores": [
+      {
+        "name": "Galaxy Store",
+        "count": 62,
+        "share_percent": 51.67
+      },
+      {
+        "name": "Google Play",
+        "count": 58,
+        "share_percent": 48.33
+      }
+    ]
+  }
+}
