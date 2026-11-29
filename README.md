@@ -4,6 +4,8 @@
 
 ![Fairy에서 게임과 질문 모드, 검색 자료를 고르는 화면](docs/screenshots/explore.webp)
 
+[RAG 파이프라인 설계](docs/design/pipeline.md) · [웹 API 명세](docs/design/web-api.md) · [수집 데이터 분포와 한계](docs/design/data-audit.md) · [구현 코드](src/)
+
 ## 검색과 답변은 어떻게 연결되나
 
 | 사용자의 질문 | Fairy의 처리 방식 |

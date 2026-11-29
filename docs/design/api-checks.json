@@ -1,0 +1,10 @@
+{
+  "http_checks": 11,
+  "status": "PASS",
+  "games": 120,
+  "valid_chat": "PASS",
+  "citations": 4,
+  "genre_condition": "PASS",
+  "genre_condition_results": 20,
+  "invalid_input_errors": "PASS"
+}
